@@ -1,0 +1,5 @@
+{
+  "name": "PDF to Audiobook PWA",
+  "description": "An installable, offline-first Progressive Web App that converts large PDF files into audiobooks using your browser's text-to-speech engine. Upload a PDF, and listen to it anytime, anywhere, with progress saved automatically.",
+  "requestFramePermissions": []
+}
